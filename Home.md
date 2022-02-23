@@ -6,3 +6,4 @@ Board is compatible with CERN DI/OT and supports up to 8 peripheral boards.
 Standard EEM modules can be used with DIOT-EEM adapters.
 The board will initially support High voltage modules and SILPA RF amplifiers.
 
+![STM system board](https://user-images.githubusercontent.com/4325054/155310133-94bcdbde-71b6-46e2-a823-56b87df3bbca.png)
